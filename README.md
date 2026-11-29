@@ -1,4 +1,4 @@
-<h3 align="left">Hi, I'm John Nzai Safari, a backend and full-stack developer</h3>
+<h3 align="left">My official name is John Safari</h3>
 
 <p align="left">
   <img src="name.svg" alt="John Safari" />
