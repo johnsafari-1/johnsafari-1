@@ -96,6 +96,9 @@ Through these projects and skills, I aim to keep building software that solves r
 <p align="left">
   <a href="mailto:nzaijohn2585@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/Johnsafari-1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/john-nzai-36759a367"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PHJlY3QgeD0nMScgeT0nMScgd2lkdGg9JzIyJyBoZWlnaHQ9JzIyJyByeD0nMycgZmlsbD0nd2hpdGUnLz48dGV4dCB4PSc0LjUnIHk9JzE4LjUnIGZvbnQtZmFtaWx5PSdBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZicgZm9udC13ZWlnaHQ9J2JvbGQnIGZvbnQtc2l6ZT0nMTUnIGZpbGw9JyMwMDc3QjUnPmluPC90ZXh0Pjwvc3ZnPg==" /></a>
+  <a href="https://www.instagram.com/johnnzai.dev"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.tiktok.com/@johnnzai.dev"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
 </p>
 
 <p align="left"><img src="https://komarev.com/ghpvc/?username=Johnsafari-1&color=2ea043&style=flat-square&label=Profile+views" /></p>
