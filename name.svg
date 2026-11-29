@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="410" height="112" viewBox="0 0 410 112">
-  <rect width="410" height="112" rx="6" fill="#151b23"/>
-  <g font-family="Consolas, 'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" font-size="22" fill="#e6edf3" xml:space="preserve">
-    <text x="20" y="38"> ╦╔═╗╦ ╦╔╗╔  ╔═╗╔═╗╔═╗╔═╗╦═╗╦</text>
-    <text x="20" y="60"> ║║ ║╠═╣║║║  ╚═╗╠═╣╠╣ ╠═╣╠╦╝║</text>
-    <text x="20" y="82">╚╝╚═╝╩ ╩╝╚╝  ╚═╝╩ ╩╚  ╩ ╩╩╚═╩</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230">
+  <rect width="840" height="230" rx="6" fill="#151b23"/>
+  <g font-family="Consolas, 'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" font-size="62" fill="#e6edf3" xml:space="preserve">
+    <text x="32" y="80" textLength="776" lengthAdjust="spacingAndGlyphs">╔═╗╔═╗╔═╗╔═╗╦═╗╦</text>
+    <text x="32" y="142" textLength="776" lengthAdjust="spacingAndGlyphs">╚═╗╠═╣╠╣ ╠═╣╠╦╝║</text>
+    <text x="32" y="204" textLength="776" lengthAdjust="spacingAndGlyphs">╚═╝╩ ╩╚  ╩ ╩╩╚═╩</text>
   </g>
 </svg>
