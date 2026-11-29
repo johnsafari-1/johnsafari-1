@@ -1,7 +1,7 @@
 <h3 align="left">My official name is John Safari</h3>
 
 <p align="left">
-  <img src="name.svg" alt="John Safari" />
+  <img src="name.svg" alt="Safari" width="100%" />
 </p>
 
 <p align="left">
