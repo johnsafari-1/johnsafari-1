@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="92" viewBox="0 0 340 92">
-  <rect width="340" height="92" rx="8" fill="#161b22"/>
-  <g font-family="Consolas, 'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" font-size="18" fill="#2ea043" xml:space="preserve">
-    <text x="22" y="33"> ╦╔═╗╦ ╦╔╗╔  ╔═╗╔═╗╔═╗╔═╗╦═╗╦</text>
-    <text x="22" y="51"> ║║ ║╠═╣║║║  ╚═╗╠═╣╠╣ ╠═╣╠╦╝║</text>
-    <text x="22" y="69">╚╝╚═╝╩ ╩╝╚╝  ╚═╝╩ ╩╚  ╩ ╩╩╚═╩</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="112" viewBox="0 0 410 112">
+  <rect width="410" height="112" rx="6" fill="#151b23"/>
+  <g font-family="Consolas, 'DejaVu Sans Mono', 'Liberation Mono', Menlo, monospace" font-size="22" fill="#e6edf3" xml:space="preserve">
+    <text x="20" y="38"> ╦╔═╗╦ ╦╔╗╔  ╔═╗╔═╗╔═╗╔═╗╦═╗╦</text>
+    <text x="20" y="60"> ║║ ║╠═╣║║║  ╚═╗╠═╣╠╣ ╠═╣╠╦╝║</text>
+    <text x="20" y="82">╚╝╚═╝╩ ╩╝╚╝  ╚═╝╩ ╩╚  ╩ ╩╩╚═╩</text>
   </g>
 </svg>
