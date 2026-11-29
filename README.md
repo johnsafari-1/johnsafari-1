@@ -85,9 +85,6 @@ Through these projects and skills, I aim to keep building software that solves r
   <img src="https://streak-stats.demolab.com?user=Johnsafari-1&theme=github-dark-blue&hide_border=true" />
 </p>
 
-<p align="left">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Johnsafari-1&theme=github-compact&hide_border=true&area=true" />
-</p>
 
 ---
 
